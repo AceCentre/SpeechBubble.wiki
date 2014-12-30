@@ -2,7 +2,13 @@ The problem with SpeechBubble
 
 ##What is SpeechBubble?
 
+SpeechBubble is a website part funded by the Department for Education, that will allow professionals and individuals to search and compare the vast range of (AAC solutions)[http://acecentre.org.uk/what-is-a-communication-aid]. 
+
 ##What has been done to-date?
+
+* We have a Bootstrap ready template with the basic design elements
+* We have a backend that is based on Flask, AngularJS and using Mongo as the no-SQL database. In short this backend allows us to create and play with a flexible data structure for different Solutions. This would traditionally be a headache to create in standard a standard RDMS but using this system we can change, remove and add elements and crucically the relationship of different elements on the fly. This backend neatly deals with the display of elements in the edit form as well as final display screen (i.e. if item x is selected and has set number of options availble then these are then displayed in the edit screen and final display screen)
+* We have a moderation and versioning system in place. This would allow public editing of content but moderation by a group of editors. All changes and content can then be viewed in a wikipedia-style, open style of publishing
 
 ##So whats the problem?
 
