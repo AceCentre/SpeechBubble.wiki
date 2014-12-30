@@ -1,4 +1,5 @@
 The problem with [SpeechBubble](http://b.speechbubble.org.uk)
+NB: This is a working document. 
 
 ##What is SpeechBubble?
 
