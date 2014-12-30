@@ -1,4 +1,4 @@
-The problem with SpeechBubble
+The problem with [SpeechBubble](http://b.speechbubble.org.uk)
 
 ##What is SpeechBubble?
 
