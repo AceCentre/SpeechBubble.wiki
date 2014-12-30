@@ -10,6 +10,7 @@ Its all UI/UX based. Here are the top 5 things that are wrong.
 
 1. Edit forms
 
+![These are long.](http://i.imgur.com/iGiUEo3.png)
   These are long. How can we effectively split these up in the most usable way? Multi-paged forms is one approach. Any others?
   Some items are multi-checboxes and items are numerous. What user pattern would be better for this?
   There are some functions on these forms which are around moderation and accepting changes. Where should these be placed? Can we reduce the overhead for these buttons cleverly (e.g. is auto-save a good idea?)
