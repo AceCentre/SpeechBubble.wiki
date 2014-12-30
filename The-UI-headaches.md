@@ -19,6 +19,8 @@ Its all UI/UX based. Here are the top 5 things that are wrong.
   We currently have a workflow a bit like this:
 
 3. Display 
+  
+  With quite a bit of checkboxes and select boxes what is the best way of displaying this? 
 
 4. Search
 
