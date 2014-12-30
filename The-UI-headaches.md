@@ -24,10 +24,9 @@ Its all UI/UX based. Here are the top 5 things that are wrong.
 
 4. Search
 
- We have an example of how this could work here:
-  
-  https://gist.github.com/willwade/697704fbae5f05c8f542
+ We have an example of how this could work [here](https://gist.github.com/willwade/697704fbae5f05c8f542)
   (download and extract it then run the search.html in a browser)
+ [Screenshot of demo](http://i.imgur.com/FniFJRB.png)
 
 4. Compare
 
