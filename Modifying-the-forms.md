@@ -5,10 +5,10 @@ Two files:
 
 Some different field types to choose from:
 
-IntegerField
-ChoiceField
-MultipleChoiceField
-TextField
-YesNoField
-MultiUrlField
-MultiPriceField
+* IntegerField
+* ChoiceField
+* MultipleChoiceField
+* TextField
+* YesNoField
+* MultiUrlField
+* MultiPriceField
