@@ -1,3 +1,3 @@
-`mongo`
-`use speechbubble`
-`db.user.find({})`
+	mongo
+	use speechbubble
+	db.user.find({})
