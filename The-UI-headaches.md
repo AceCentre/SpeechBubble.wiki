@@ -6,8 +6,11 @@ SpeechBubble is a website part funded by the Department for Education, that will
 
 ##What has been done to-date?
 
+* We have had a lengthy consultation period with a range of questions and issues from design and functionality to sustainability. 
+* This has led to a range of wireframes and basic structure being sketched out. 
+* A number of the functions have been reduced to get to a working site (e.g. ratings and reviews are being postponed)
 * We have a Bootstrap ready template with the basic design elements
-* We have a backend that is based on Flask, AngularJS and using Mongo as the no-SQL database. In short this backend allows us to create and play with a flexible data structure for different Solutions. This would traditionally be a headache to create in standard a standard RDMS but using this system we can change, remove and add elements and crucically the relationship of different elements on the fly. This backend neatly deals with the display of elements in the edit form as well as final display screen (i.e. if item x is selected and has set number of options availble then these are then displayed in the edit screen and final display screen)
+* We have a backend that is based on Flask, AngularJS and using Mongo as the no-SQL database. In short this backend allows us to create and play with a flexible data structure for different Solutions. This would traditionally be a headache to create in standard a standard RDMS but using this system we can change, remove and add elements and crucially the relationship of different elements on the fly. This backend neatly deals with the display of elements in the edit form as well as final display screen (i.e. if item x is selected and has set number of options available then these are then displayed in the edit screen and final display screen)
 * We have a moderation and versioning system in place. This would allow public editing of content but moderation by a group of editors. All changes and content can then be viewed in a wikipedia-style, open style of publishing
 
 ##So whats the problem?
