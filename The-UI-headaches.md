@@ -2,7 +2,7 @@ The problem with SpeechBubble
 
 ##What is SpeechBubble?
 
-SpeechBubble is a website part funded by the Department for Education, that will allow professionals and individuals to search and compare the vast range of (AAC solutions)[http://acecentre.org.uk/what-is-a-communication-aid]. 
+SpeechBubble is a website part funded by the Department for Education, that will allow professionals and individuals to search and compare the vast range of [AAC solutions](http://acecentre.org.uk/what-is-a-communication-aid). 
 
 ##What has been done to-date?
 
