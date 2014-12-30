@@ -19,8 +19,9 @@ Its all UI/UX based. Here are the top 5 things that are wrong.
 Note the site uses AngularJS to cleverly hide/show various elements on the screen depending on elements that have been clicked however the forms are still long. Sometimes very long if you expand certain elements. 
 ![](http://i.imgur.com/iGiUEo3.png)
   * How can we effectively split these up in the most usable way? Multi-paged forms is one approach. Any others?
+  * The forms are dynamic - i.e. when I click on one aspect that may have a range of children questions these children questions are then displayed. But we imagine users may find it confusing the way elements just suddenly appear on the page in response to selections made above. Perhaps indenting child elements would help here? Any other suggestions?
   * Some items are multi-checkboxes and items are numerous. What user pattern would be better for this?
-  * There are some functions on these forms which are around moderation and accepting changes. Where should these be placed? Can we reduce the overhead for these buttons cleverly (e.g. is auto-save a good idea?)
+  * The positioning of the save/finalise/delete draft and moderation buttons. Given the length of the page, I'd imagine it'd be easy for users to not know where they are. We could implement auto-save which may help to a certain degree but some of these functions are still important for the moderation system. 
 
 2. Moderation. 
 
