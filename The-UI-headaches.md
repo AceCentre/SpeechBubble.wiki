@@ -27,6 +27,13 @@ Note the site uses AngularJS to cleverly hide/show various elements on the scree
 
   We currently have a workflow a bit like this:
 
+  Regular user creates a product. This can take a bit of time. Any changes they make are as a draft form.
+  When the user hits 'Finalise' and the entry validates correctly then the item is pushed to the moderation queue.
+  Moderators are alerted via email.
+  Moderators can then edit this entry and accept the changes. 
+
+  We feel confident that this workflow is correct however we do realise that there are some UX aspects that could be improved. E.g. naming of buttons (e.g. Finalise) and making it clearer where the resource they are creating is in the process. 
+
 3. Display 
   
   With quite a bit of checkboxes and select boxes what is the best way of displaying this? 
@@ -36,7 +43,10 @@ Note the site uses AngularJS to cleverly hide/show various elements on the scree
  We have an example of how this could work [here](https://gist.github.com/willwade/697704fbae5f05c8f542)
   (download and extract it then run the search.html in a browser)
  ![Screenshot of demo](http://i.imgur.com/FniFJRB.png)
+  Any suggestions welcome ;)
 
-4. Compare
+5. Compare
+
+ This has been drafted for a little later along the path. Any suggestions on how this can be done and shown easily are welcome
 
 
