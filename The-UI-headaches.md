@@ -1,0 +1,32 @@
+The problem with SpeechBubble
+
+##What is SpeechBubble?
+
+##What has been done to-date?
+
+##So whats the problem?
+
+Its all UI/UX based. Here are the top 5 things that are wrong.
+
+1. Edit forms
+
+  These are long. How can we effectively split these up in the most usable way? Multi-paged forms is one approach. Any others?
+  Some items are multi-checboxes and items are numerous. What user pattern would be better for this?
+  There are some functions on these forms which are around moderation and accepting changes. Where should these be placed? Can we reduce the overhead for these buttons cleverly (e.g. is auto-save a good idea?)
+
+2. Moderation. 
+
+  We currently have a workflow a bit like this:
+
+3. Display 
+
+4. Search
+
+ We have an example of how this could work here:
+  
+  https://gist.github.com/willwade/697704fbae5f05c8f542
+  (download and extract it then run the search.html in a browser)
+
+4. Compare
+
+
