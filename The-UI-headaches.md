@@ -1,5 +1,6 @@
 The problem with [SpeechBubble](http://b.speechbubble.org.uk)
 NB: This is a working document. 
+We have a number of detailed UI aspects on the issue queue. This page outlines some of [the overall problems](https://github.com/ACECentre/SpeechBubble/labels/UI)
 
 ##What is SpeechBubble?
 
@@ -54,5 +55,4 @@ Its all a UI/UX headache! Here are the top 5 things that need looking at..
 5. Compare
 
  This has been drafted for a little later along the path. Any suggestions on how this can be done and shown easily are welcome
-
 
