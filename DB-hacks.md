@@ -1,0 +1,2 @@
+db.product.remove({})
+
