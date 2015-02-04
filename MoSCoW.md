@@ -1,3 +1,17 @@
+* 1. Editing
+  * 1.1  Product type - Hardware - Advanced
+
+* 2. Moderation
+* 3. Moderation - Admin
+* 4. User settings - view
+* 5. Display view
+* 6. Search (/homepage)
+* 7. Registration
+
+
+***
+
+
 #1. Editing
 ##MUST
 
