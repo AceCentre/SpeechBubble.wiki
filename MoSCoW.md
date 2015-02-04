@@ -20,7 +20,7 @@
 
 #2. Display view
 
-#3. Search 
+#3. Search (/Homepage)
 
 #4. Flat pages
 
