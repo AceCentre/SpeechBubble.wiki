@@ -1,6 +1,6 @@
 1. Editing
-  1.1  Product type - Hardware - Advanced
-  1.2  Product type - Hardware - Simple
+    1.1.   Product type - Hardware - Advanced
+    1.2.   Product type - Hardware - Simple
 2. Moderation
 3. Moderation - Admin
 4. User settings - view
