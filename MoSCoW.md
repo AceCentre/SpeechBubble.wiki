@@ -1,6 +1,7 @@
 1. Editing
 
     1.1.   Product type - Hardware - Advanced
+
     1.2.   Product type - Hardware - Simple
 
 2. Moderation
