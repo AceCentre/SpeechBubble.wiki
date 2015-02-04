@@ -18,13 +18,13 @@
 
 #4. User settings view
 
-#2. Display view
+#5. Display view
 
-#3. Search (/Homepage)
+#6. Search (/Homepage)
 
 #4. Flat pages
 
-#1. Registration
+#7. Registration
 
 ##MUST
 * Collect the following fields: firstname, lastname, email, city………..
