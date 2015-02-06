@@ -12,13 +12,13 @@
 ## Index
 
 1. [Editing](#1-editing)
-    * 1.1.1. Product type - Hardware - Advanced
-    * 1.1.2. Product type - Hardware - Simple
-    * 1.1.3. Product type - Hardware - Low-tech
-    * 1.1.4. Product type - Software/App 
-    * 1.1.5. Product type - Vocabulary
-    * 1.1.6. Product type - Accessory
-    * 1.1.7. Supplier
+    * [1.1.1. Product type - Hardware - Advanced](#111-product-type---hardware---advanced)
+    * [1.1.2. Product type - Hardware - Simple](#112-product-type---hardware----simple)
+    * [1.1.3. Product type - Hardware - Low-tech](#112-product-type---hardware----low-tech)
+    * [1.1.4. Product type - Software/App](#112-product-type---software-app) 
+    * [1.1.5. Product type - Vocabulary](#112-product-type---vocabulary)
+    * [1.1.6. Product type - Accessory](#112-product-type---accessory)
+    * [1.1.7. Supplier](#112-product-type---supplier)
 2. [Flat pages](#2-flat-pages)
 3. [Contact form](#3-contact-form)
 4. [Moderation](#4-moderation)
@@ -98,7 +98,7 @@ NB: Was called "AssociatedList" in original mockups
 ###Should
 * Each entry is just presented to the end user as a table. Each item in the list does not have to have its own separate page. 
  
-#1.1.6 Supplier 
+#1.1.7 Supplier 
 ###Must
 * Each supplier has a name, URL, support details (text field), region
 * One region for each Supplier
