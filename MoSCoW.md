@@ -193,9 +193,8 @@
 * Take the user to account page on success.
 * If mailing-list checked then [subscribe to Mailchimp list](https://apidocs.mailchimp.com/api/2.0/lists/subscribe.php) 
 
-'''
-                mcout = mailchimp_client.lists.subscribe('ec5a06da07', {'email':_email_}, {'groupings': [{'id': 11085,'groups': ('SpeechBubble','')}], 'optin_ip':usersip, 'LOCATION':'Unspecified','POINT':'SpeechBubble','TYPE':_role_},'html', True, True, False)
-'''
+    mcout = mailchimp_client.lists.subscribe('ec5a06da07', {'email':_email_}, {'groupings': [{'id': 11085,'groups': ('SpeechBubble','')}], 'optin_ip':usersip, 'LOCATION':'Unspecified','POINT':'SpeechBubble','TYPE':_role_},'html', True, True, False)
+
 
 ##SHOULD
 * Send a welcome email. 
