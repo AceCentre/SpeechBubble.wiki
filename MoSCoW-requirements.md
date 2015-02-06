@@ -129,11 +129,13 @@ NB: Was called "AssociatedList" in original mockups
 * These pages need to be editable
 
 ###Should
-* Most of these pages are text. Hence it makes sense putting them on the server as markdown if possible. 
+* Should be a standard design that follows the design pattern of the site
+* Most of these pages are styled text with some images/links. Hence it makes sense putting them on the server as markdown if possible. 
 
 ###Could
 * Allow for a dynamic route e.g. /path - if path not defined then try and file the static file in /filesys/pages/path - and if not found then provide 404. 
 * Use [harp](https://www.npmjs.com/package/harp)? 
+* Could make use of [markdown extensions](https://en.wikipedia.org/wiki/Markdown#Extensions), notably [TOC](https://github.com/hail2u/node-gfmtoc) ([or](https://www.npmjs.com/package/marked-toc) [or maybe](https://github.com/tj/node-discount)) for better styling - particularly for long pages. [This may help!](https://github.com/cko/markdown-node-guide)
 
 #3. Contact form
 ## COULD
