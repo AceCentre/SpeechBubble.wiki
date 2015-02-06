@@ -11,14 +11,15 @@
 
 ## Index
 
+0. [Creating](#0-creating)
 1. [Editing](#1-editing)
     * [1.1.1. Product type - Hardware - Advanced](#111-product-type---hardware---advanced)
     * [1.1.2. Product type - Hardware - Simple](#112-product-type---hardware---simple)
     * [1.1.3. Product type - Hardware - Low-tech](#113-product-type---hardware---low-tech)
     * [1.1.4. Product type - Software/App](#114-product-type---software-app) 
     * [1.1.5. Product type - Vocabulary](#115-product-type---vocabulary)
-    * [1.1.6. Product type - Accessory](#116-product-type---accessory)
-    * [1.1.7. Supplier](#117-product-type---supplier)
+    * [1.1.6. Supplier](#116-product-type---supplier)
+    * [1.1.7. Product type - Accessory](#117-product-type---accessory)
 2. [Flat pages](#2-flat-pages)
 3. [Contact form](#3-contact-form)
 4. [Moderation](#4-moderation)
@@ -29,16 +30,31 @@
 9. [Registration](#9-registration)
 10. [Emails-out](#10-emails-out)
 11. [Compare](#11-compare)
+12. [Comments](#12-comments)
 
 ***
 
+#0. Creating
 
-#1. Editing
+NB: Some of the MSC are found in Moderation, Editing. 
+
+###Must
+* Provide a walk-through type interface to allow the user to have a easy to use interface through the creation process. (see current dev branch for the startings of this)
+* Allow a user to create entries for each of the Product types (See [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier)). For an overview of these [see also this image](https://drive.google.com/file/d/0B91pKdPTCdPybEcwMEFTdm83MTA/view?usp=sharing).
+
+###Should
+* Any logged in user can create. 
+
+#1. Editing/Creating
+
 ###Must
 * Be allowed by registered users
 * Anybody can edit any item already created. All edits are moderated by one of the users in the Moderator group
 * Should be able to edit the five different aspects: Hardware, Suppliers, Software, Vocabulary,  
 * Edit - same as create screen but with a textfield 'summary of changes for moderator'. 
+* Deletes only possible by admin. Equipment can be marked as "Discontinued" which makes it unavailable to the search interface. 
+* Each item must have a unique url. URL's should be simple as possible. domain.com/_title_ of product for example. An editor can change the URL but this does not need to be shown explicitly (e.g. Under an "advanced" tab for example). If a route for _title_ already exists then urls should be _title_n where n is incremental. 
+ 
 
 ###Should
 * Note that all pages should have a version history. Edits are made to the latest version.  
@@ -49,7 +65,7 @@
 * Auto Save
 * Editors get notified by email of any new edits and to check the moderation queue
 * Forms are long. How do we best display this? Multi-stage forms? (see issue [#7](https://github.com/ACECentre/SpeechBubble/issues/7) and latest dev build where Lyndon was converting to multi-stage forms)
-
+* For different versions of the entry its suggested that domain.com/1010151234/_title_ may be suitable where 101010141234 DMYHM 
 
 #1.1.1 Product type - Hardware - Advanced
 ###Must
@@ -86,19 +102,7 @@
 
 ###Could
 
-#1.1.6 Product type - Accessory
-NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
-NB: Was called "AssociatedList" in original mockups
-
-###Must
-* Each "Accessory Page" has title, Long Text, Images (Multiple), and an associated List
-* Each associated accessory list entry has: Title, Text (450), Associated Links (3 max), Images (3 max), Cost, Manufacturer/Author. 
-* All accessory pages are listed under /accessories - a list of the accessory lists are then presented. 
-
-###Should
-* Each entry is just presented to the end user as a table. Each item in the list does not have to have its own separate page. 
- 
-#1.1.7 Supplier 
+#1.1.6 Supplier 
 ###Must
 * Each supplier has a name, URL, support details (text field), region
 * One region for each Supplier
@@ -111,6 +115,19 @@ NB: Was called "AssociatedList" in original mockups
 ###Could
 * regions could have an admin view
 * Each supplier could have multiple regions. 
+
+#1.1.7 Product type - Accessory
+NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
+NB: Was called "AssociatedList" in original mockups
+
+###Must
+* Each "Accessory Page" has title, Long Text, Images (Multiple), and an associated List
+* Each associated accessory list entry has: Title, Text (450), Associated Links (3 max), Images (3 max), Cost, Manufacturer/Author. 
+* All accessory pages are listed under /accessories - a list of the accessory lists are then presented. 
+
+###Should
+* Each entry is just presented to the end user as a table. Each item in the list does not have to have its own separate page. 
+ 
 
 #2. Flat pages
 ###Must
@@ -244,7 +261,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 ###Could
 * Require the user to click link in welcome email to validate their email address before being able to login
 * Use Mandrill-API for mailings 
-
+* Try and detect spam accounts
 
 #10. Emails-out
 
@@ -263,3 +280,15 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 * A method of adding items from each item description (in detail view etc)
 * A method of removing items from the queue.
 * A display view of seeing items side by side.
+
+#12. Comments
+#Must
+* Comments on all types excluding accessory pages.  [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier). 
+* Have a method of reviewing comments. 
+
+#Should
+* Comments should be moderated. This can be done via Disqus or other external site if required
+* Have some spam filtering systems. 
+
+#Could
+* Moderation be done via a admin screen available to moderators. 
