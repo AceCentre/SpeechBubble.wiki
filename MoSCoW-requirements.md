@@ -20,7 +20,7 @@
 4. [Moderation](#4-moderation)
 5. [User settings - view](#5-user-settings-view)
 6. [Admin-User settings](#admin-user-settings)
-7. [Display view](#7-display-view)
+7. [Display views](#7-display-view)
 8. [Search (/homepage)](#8-search-homepage)
 9. [Registration](#9-registration)
 10. [Emails-out](#10-emails-out)
@@ -82,19 +82,30 @@
 ###Could
 
 #1.1.6 Product type - Accessory
+NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
+NB: Was called "AssociatedList" in original mockups
+
 ###Must
+* Each "Accessory Page" has title, Long Text, Images (Multiple), and an associated List
+* Each associated accessory list entry has: Title, Text (450), Associated Links (3 max), Images (3 max), Cost, Manufacturer/Author. 
+* All accessory pages are listed under /accessories - a list of the accessory lists are then presented. 
 
 ###Should
-
-###Could
-
-
+* Each entry is just presented to the end user as a table. Each item in the list does not have to have its own separate page. 
+ 
 #1.1.6 Supplier 
 ###Must
+* Each supplier has a name, URL, support details (text field), region
+* One region for each Supplier
+* If a supplier has multiple regions they should enter their details in multiple times
 
 ###Should
+* regions are listed in a region table in the database (i.e. editable). Just a string. 
+* regions should be at outset: UK, Europe, Australia, USA, Worldwide. 
 
 ###Could
+* regions could have an admin view
+* Each supplier could have multiple regions. 
 
 #2. Flat pages
 ###Must
@@ -164,7 +175,7 @@
 #7. Display view
 ###Must
 * Display each product type individually. 
-* Display in a intuitive manner (see User Stories brief for more information)
+* Display in a intuitive manner (see User Stories brief for more information and [issue #20](https://github.com/ACECentre/SpeechBubble/issues/20) for discussion re: icons)
 
 ###Should
 * Show relationships between product types. E.g. If hit a Software - show related vocabularies and related hardware. 
@@ -180,16 +191,17 @@
 >     Ease of use
 >     Ease of editing
 >     Reliability
+* Display suppliers
 
 ###Could
+* Display associated supported products for each supplier 
 
 #8. Search (/Homepage)
-
-* An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/14). 
+ 
 
 ###Must
 * Be able to search on a range of predefined aspects. 
-* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  
+* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/14). Note that not all items are in Vocabularies. For example if you select "NO" to predefined vocabulary then the search will look through ALL items with or without associated vocabularies AND Devices AND Software which meet the other criteria (Access and dedicated features). 
 
 ###Should
 * Provide an interface to specifically choose all types that run on a particular type of hardware or operating system
@@ -197,7 +209,7 @@
 * On clicking this it would provide a form of relevant items (similar to the edit form of each) to allow a user to search on features 
 
 ###Could
-* Provide an interface to list all suppliers, with a filter of region
+* Provide an interface to list all suppliers, with a filter of region.
 * Provide an interface to search all-text across site
 
 
@@ -228,4 +240,13 @@
 * Make use of Mandrill-API for mailing out
 
 #11. Compare 
+Please see 'User stories brief' for more information
+Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for more info
 
+##Must
+* Maximum of 4 items to compare. (may reduce this to three if we don't have the screen space)
+* You can only compare any product type with any other of the same type (e.g. a hardware with a hardware, software with a software).
+* A visual 'compare queue' in a static pane on the page (side bar somewhere)
+* A method of adding items from each item description (in detail view etc)
+* A method of removing items from the queue.
+* A display view of seeing items side by side.
