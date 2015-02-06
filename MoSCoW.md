@@ -161,20 +161,16 @@
 * Show relationships between product types. E.g. If hit a Software - show related vocabularies and related hardware. 
 * Provide a comments system. Disqus is fine. Ideally should link with the login/auth system of site. 
 * Provide a rating system for hardware and software (see issue [#21](https://github.com/ACECentre/SpeechBubble/issues/21))  
-`
-    Hardware
 
-    Reliability
-    Appearance
-    Ease of use
+>     Hardware
+>     Reliability
+>     Appearance
+>     Ease of use
 
-    Software
-    
-    Ease of use
-    Ease of editing
-    Reliability
-
-`
+>     Software
+>     Ease of use
+>     Ease of editing
+>     Reliability
 
 ##COULD
 
