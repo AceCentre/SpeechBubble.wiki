@@ -41,6 +41,7 @@ NB: Some of the MSC elements specific to different areas are found in Moderation
 ###Must
 * Provide a walk-through type interface to allow the user to have a easy to use interface through the creation process. (see current dev branch for the startings of this)
 * Allow a user to create entries for each of the Product types (See [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier)). For an overview of these [see also this image](https://drive.google.com/file/d/0B91pKdPTCdPybEcwMEFTdm83MTA/view?usp=sharing).
+* The logic and definition of each product type needs to be flexible. As new features get added or become redundant we need a way of maintaining the system. (This was one of the core decisions behind going to a bespoke system rather than developing django). It can be some kind of template, XML file or something else. i.e. it will not be regularly but in the first 6 months it is expected this logic may get altered quite (e.g. 40%) a bit 
 
 ###Should
 * Any logged in user can create. 
