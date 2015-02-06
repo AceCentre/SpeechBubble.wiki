@@ -1,4 +1,4 @@
-1. Editing
+1. [Editing](#1-editing)
     * 1.1.1. Product type - Hardware - Advanced
     * 1.1.2. Product type - Hardware - Simple
     * 1.1.3. Product type - Hardware - Low-tech
@@ -6,15 +6,15 @@
     * 1.1.5. Product type - Vocabulary
     * 1.1.6. Product type - Accessory
     * 1.1.7. Supplier
-2. Flat pages
-3. Contact form
-5. Moderation
-6. User settings - view
-7. Admin-User settings
-7. Display view
-8. Search (/homepage)
-9. Registration
-10. Emails-out
+2. [Flat pages](#2-flat-pages)
+3. [Contact form](#3-contact-form)
+4. [Moderation](#4-moderation)
+5. [User settings - view](#5-user-settings-view)
+6. [Admin-User settings](#admin-user-settings)
+7. [Display view](#7-display-view)
+8. [Search (/homepage)](#8-search-homepage)
+9. [Registration](#9-registration)
+10. [Emails-out](#10-emails-out)
 
 ***
 
