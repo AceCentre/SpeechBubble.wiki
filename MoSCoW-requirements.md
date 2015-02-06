@@ -36,7 +36,7 @@
 
 #0. Creating
 
-NB: Some of the MSC are found in Moderation, Editing. 
+NB: Some of the MSC elements specific to different areas are found in Moderation & Editing. 
 
 ###Must
 * Provide a walk-through type interface to allow the user to have a easy to use interface through the creation process. (see current dev branch for the startings of this)
@@ -65,9 +65,12 @@ NB: Some of the MSC are found in Moderation, Editing.
 * Auto Save
 * Editors get notified by email of any new edits and to check the moderation queue
 * Forms are long. How do we best display this? Multi-stage forms? (see issue [#7](https://github.com/ACECentre/SpeechBubble/issues/7) and latest dev build where Lyndon was converting to multi-stage forms)
-* For different versions of the entry its suggested that domain.com/1010151234/_title_ may be suitable where 101010141234 DMYHM 
+* For different versions of the entry its suggested that domain.com/1010151234/_title_ may be suitable where 101010141234 is DMYHM . Happy for a better suggestion. 
 
 #1.1.1 Product type - Hardware - Advanced
+
+Think of this as a PC/iPad/Tablet. An example of this is a iPad or an [Accent 1000](http://www.liberator.co.uk/accent-1000.html). 
+
 ###Must
 
 ###Should
@@ -75,6 +78,9 @@ NB: Some of the MSC are found in Moderation, Editing.
 ###Could
 
 #1.1.2 Product type - Hardware - Simple
+
+Think of this as a talking button. i.e. it has a standard AA battery and a recordable chip in it that can record your voice then play it back when a button is hit. Devices can have one more or many buttons on them. An example of this is a [TechTalk](http://www.evas.com/Datasheets/AMDITECH.htm)
+
 ###Must
 
 ###Should
@@ -82,6 +88,9 @@ NB: Some of the MSC are found in Moderation, Editing.
 ###Could
 
 #1.1.3 Product type - Hardware - Low-tech
+
+Think of this as a paper based book - or resource you create to print in paper. An example of this is [PODD](http://www.novita.org.au/Content.aspx?p=683). 
+
 ###Must
 
 ###Should
@@ -89,6 +98,9 @@ NB: Some of the MSC are found in Moderation, Editing.
 ###Could
 
 #1.1.4 Product type - Software/App
+
+This is software that runs on a Hardware - Advanced system. Examples include [Tobii Communicator](http://www.tobii.com/en/assistive-technology/global/products/software/tobii-communicator/), [The Grid 2](http://sensorysoftware.com/grid-software-for-aac/grid2_aac_software/) or apps such as [Proloquo2Go](http://www.assistiveware.com/product/proloquo2go). Note some Hardware can run multiple Software's. (e.g. an iPad can have multiple apps.) Some hardware can only run one software (e.g. [Nova Chat](http://www.liberator.co.uk/nova-chat-8.html)). 
+
 ###Must
 
 ###Should
@@ -96,6 +108,9 @@ NB: Some of the MSC are found in Moderation, Editing.
 ###Could
 
 #1.1.5 Product type - Vocabulary
+
+This is how the words are laid out in the system (NB: Software, Hardware-Simple and Hardware-Low-tech can all have vocabulary. Its largely going to be Software however). For example we could lay the words out with 'core' words (e.g. Me, Go, Want) or lots of nouns in topic pages 'School', 'Food', 'Cinema'). We may use phrases  or we may use singular words. We also may use [symbols](http://www.widgit.com/symbols/index.htm) (its the same as an icon) to help support individuals with poor eyesight or literacy. Here is an [example of some types of Vocabulary that run in the Grid 2 software](http://www.smartboxat.com/software/grid-sets/). Some software has only one Vocabulary. Some (such as the Grid) have many. Some may have None ready made. 
+
 ###Must
 
 ###Should
