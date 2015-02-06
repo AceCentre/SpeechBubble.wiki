@@ -305,6 +305,7 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 #Should
 * Comments should be moderated. This can be done via Disqus or other external site if required
 * Have some spam filtering systems. 
+* [SSO](https://help.disqus.com/customer/portal/articles/236206-integrating-single-sign-on) if using a external comments provider
 
 #Could
 * Moderation be done via a admin screen available to moderators. 
