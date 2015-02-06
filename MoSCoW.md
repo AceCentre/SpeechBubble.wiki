@@ -161,7 +161,7 @@
 * Show relationships between product types. E.g. If hit a Software - show related vocabularies and related hardware. 
 * Provide a comments system. Disqus is fine. Ideally should link with the login/auth system of site. 
 * Provide a rating system for hardware and software (see issue [#21](https://github.com/ACECentre/SpeechBubble/issues/21))  
-'''
+`
     Hardware
 
     Reliability
@@ -174,7 +174,7 @@
     Ease of editing
     Reliability
 
-'''
+`
 
 ##COULD
 
@@ -193,7 +193,7 @@
 * Take the user to account page on success.
 * If mailing-list checked then [subscribe to Mailchimp list](https://apidocs.mailchimp.com/api/2.0/lists/subscribe.php) 
 
-    mcout = mailchimp_client.lists.subscribe('ec5a06da07', {'email':_email_}, {'groupings': [{'id': 11085,'groups': ('SpeechBubble','')}], 'optin_ip':usersip, 'LOCATION':'Unspecified','POINT':'SpeechBubble','TYPE':_role_},'html', True, True, False)
+`    mcout = mailchimp_client.lists.subscribe('ec5a06da07', {'email':_email_}, {'groupings': [{'id': 11085,'groups': ('SpeechBubble','')}], 'optin_ip':usersip, 'LOCATION':'Unspecified','POINT':'SpeechBubble','TYPE':_role_},'html', True, True, False)`
 
 
 ##SHOULD
