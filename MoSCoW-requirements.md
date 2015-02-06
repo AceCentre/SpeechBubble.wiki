@@ -249,10 +249,14 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 >     Ease of use
 >     Ease of editing
 >     Reliability
+
+* Any links to play.google.com or itunes needs to go via a LinkDoubler account to help pay for the ongoing development and upkeep of the site. 
 * Display suppliers
 
 ###Could
 * Display associated supported products for each supplier 
+* If a user is from the states the site could change the regional information shown to the user. e.g. default to $ for pricing and region: US making all other regions in search lower priority. 
+
 
 #9. Search (/Homepage)
  
