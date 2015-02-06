@@ -1,3 +1,12 @@
+
+
+##Notes:
+
+* For details of Mandrill, Mailchimp etc see [this](https://docs.google.com/document/d/1rIv5seRBxc7kAjiKI_XARzhnfE2VUS8yE30If6cNGyY/edit?usp=sharing)
+* For original mock-ups see [this](https://drive.google.com/drive/u/0/#folders/0B91pKdPTCdPyVUlHQkdfRTZGZFE/0B91pKdPTCdPyd0R0bU5TOFNrZ0U) 
+
+## Index
+
 1. [Editing](#1-editing)
     * 1.1.1. Product type - Hardware - Advanced
     * 1.1.2. Product type - Hardware - Simple
