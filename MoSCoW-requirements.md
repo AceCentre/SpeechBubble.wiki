@@ -11,8 +11,8 @@
 
 ## Index
 
-0. [Creating](#0-creating)
-1. [Editing](#1-editing)
+1. [Creating](#1-creating)
+2. [Editing](#2-editing)
     * [1.1.1. Product type - Hardware - Advanced](#111-product-type---hardware---advanced)
     * [1.1.2. Product type - Hardware - Simple](#112-product-type---hardware---simple)
     * [1.1.3. Product type - Hardware - Low-tech](#113-product-type---hardware---low-tech)
@@ -20,17 +20,17 @@
     * [1.1.5. Product type - Vocabulary](#115-product-type---vocabulary)
     * [1.1.6. Supplier](#116-product-type---supplier)
     * [1.1.7. Product type - Accessory](#117-product-type---accessory)
-2. [Flat pages](#2-flat-pages)
-3. [Contact form](#3-contact-form)
-4. [Moderation](#4-moderation)
-5. [User settings - view](#5-user-settings-view)
-6. [Admin-User settings](#admin-user-settings)
-7. [Display views](#7-display-view)
-8. [Search (/homepage)](#8-search-homepage)
-9. [Registration](#9-registration)
-10. [Emails-out](#10-emails-out)
-11. [Compare](#11-compare)
-12. [Comments](#12-comments)
+3. [Flat pages](#3-flat-pages)
+4. [Contact form](#4-contact-form)
+5. [Moderation](#5-moderation)
+6. [User settings - view](#6-user-settings-view)
+7. [Admin-User settings](#7-admin-user-settings)
+8. [Display views](#8-display-view)
+9. [Search (/homepage)](#9-search-homepage)
+10. [Registration](#10-registration)
+11. [Emails-out](#11-emails-out)
+12. [Compare](#12-compare)
+13. [Comments](#13-comments)
 
 ***
 
