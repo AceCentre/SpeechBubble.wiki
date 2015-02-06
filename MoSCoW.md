@@ -92,14 +92,14 @@
 * A number of static pages need to exist. These are at present 
 
 >    accessibility
-    privacy-policy
-    contact-details
-    help/
-        overview
-        Glossary
-    resources/
-        what-is-a-communication-aid
-        assessing-for-a-communicaion-aid
+>    privacy-policy
+>    contact-details
+>    help/
+>        overview
+>        Glossary
+>    resources/
+>        what-is-a-communication-aid
+>        assessing-for-a-communicaion-aid
 
 * These pages need to be editable
 
