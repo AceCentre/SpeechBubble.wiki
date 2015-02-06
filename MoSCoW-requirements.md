@@ -28,6 +28,7 @@
 8. [Search (/homepage)](#8-search-homepage)
 9. [Registration](#9-registration)
 10. [Emails-out](#10-emails-out)
+11. [Compare](#11-compare)
 
 ***
 
