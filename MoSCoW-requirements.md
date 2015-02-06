@@ -1,9 +1,13 @@
+#SpeechBubble MoSCoW 
 
 
 ##Notes:
 
 * For details of Mandrill, Mailchimp etc see [this](https://docs.google.com/document/d/1rIv5seRBxc7kAjiKI_XARzhnfE2VUS8yE30If6cNGyY/edit?usp=sharing)
 * For original mock-ups see [this](https://drive.google.com/drive/u/0/#folders/0B91pKdPTCdPyVUlHQkdfRTZGZFE/0B91pKdPTCdPyd0R0bU5TOFNrZ0U) 
+* For original 'Edit view' screen 'if' logic (NB: This is pseudocode) see [this](https://drive.google.com/folderview?id=0B91pKdPTCdPyfkhhbkFzcmJpbVV6ZGdVVE1zdWwzLU1uNDl5OVJDTU5MMG53N3VpUy03UzA&usp=sharing) (NB: Most of this logic is in place in current dev branch)
+* Just as an aside.. Server details: We have in place a [BigV server from ByteMark](http://www.bigv.io) running Debian Wheezy and running a modified version of [symbiosis](http://symbiosis.bytemark.co.uk). Server is running a couple of small flask based site (http://aacinfo.com) and a couple of small scripts.  Happy to consider looking at something else for SpeechBubble if needed. 
+
 
 ## Index
 
