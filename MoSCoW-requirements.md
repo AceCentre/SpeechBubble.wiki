@@ -304,7 +304,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 Please see 'User stories brief' for more information
 Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for more info
 
-##Must
+###Must
 * Maximum of 4 items to compare. (may reduce this to three if we don't have the screen space)
 * You can only compare any product type with any other of the same type (e.g. a hardware with a hardware, software with a software).
 * A visual 'compare queue' in a static pane on the page (side bar somewhere)
@@ -313,14 +313,14 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 * A display view of seeing items side by side.
 
 #13. Comments
-#Must
+###Must
 * Comments on all types excluding accessory pages.  [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier). 
 * Have a method of reviewing comments. 
 
-#Should
+###Should
 * Comments should be moderated. This can be done via Disqus or other external site if required
 * Have some spam filtering systems. 
 * [SSO](https://help.disqus.com/customer/portal/articles/236206-integrating-single-sign-on) if using a external comments provider
 
-#Could
+###Could
 * Moderation be done via a admin screen available to moderators. 
