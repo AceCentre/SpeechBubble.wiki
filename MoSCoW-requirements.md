@@ -5,7 +5,7 @@
 
 * For details of Mandrill, Mailchimp etc see [this](https://docs.google.com/document/d/1rIv5seRBxc7kAjiKI_XARzhnfE2VUS8yE30If6cNGyY/edit?usp=sharing)
 * For original mock-ups see [this](https://drive.google.com/drive/u/0/#folders/0B91pKdPTCdPyVUlHQkdfRTZGZFE/0B91pKdPTCdPyd0R0bU5TOFNrZ0U) 
-* For original 'Edit view' screen 'if' logic (NB: This is pseudocode) see [this](https://drive.google.com/folderview?id=0B91pKdPTCdPyfkhhbkFzcmJpbVV6ZGdVVE1zdWwzLU1uNDl5OVJDTU5MMG53N3VpUy03UzA&usp=sharing) (NB: Most of this logic is in place in current dev branch)
+* For original 'Edit view' screen 'if' logic (NB: This is pseudocode) see [this](https://drive.google.com/folderview?id=0B91pKdPTCdPyfkhhbkFzcmJpbVV6ZGdVVE1zdWwzLU1uNDl5OVJDTU5MMG53N3VpUy03UzA&usp=sharing) (NB: Most of this logic is in place in current dev branch. Individual links are linked below)
 * Just as an aside.. Server details: We have in place a [BigV server from ByteMark](http://www.bigv.io) running Debian Wheezy and running a modified version of [symbiosis](http://symbiosis.bytemark.co.uk). Server is running a couple of small flask based site (http://aacinfo.com) and a couple of small scripts.  Happy to consider looking at something else for SpeechBubble if needed. 
 
 
@@ -72,6 +72,8 @@ NB: Some of the MSC elements specific to different areas are found in Moderation
 
 Think of this as a PC/iPad/Tablet. An example of this is a iPad or an [Accent 1000](http://www.liberator.co.uk/accent-1000.html). 
 
+See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+
 ###Must
 
 ###Should
@@ -81,6 +83,8 @@ Think of this as a PC/iPad/Tablet. An example of this is a iPad or an [Accent 10
 #1.1.2 Product type - Hardware - Simple
 
 Think of this as a talking button. i.e. it has a standard AA battery and a recordable chip in it that can record your voice then play it back when a button is hit. Devices can have one more or many buttons on them. An example of this is a [TechTalk](http://www.evas.com/Datasheets/AMDITECH.htm)
+
+See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
 
 ###Must
 
@@ -92,6 +96,8 @@ Think of this as a talking button. i.e. it has a standard AA battery and a recor
 
 Think of this as a paper based book - or resource you create to print in paper. An example of this is [PODD](http://www.novita.org.au/Content.aspx?p=683). 
 
+See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+
 ###Must
 
 ###Should
@@ -102,6 +108,8 @@ Think of this as a paper based book - or resource you create to print in paper. 
 
 This is software that runs on a Hardware - Advanced system. Examples include [Tobii Communicator](http://www.tobii.com/en/assistive-technology/global/products/software/tobii-communicator/), [The Grid 2](http://sensorysoftware.com/grid-software-for-aac/grid2_aac_software/) or apps such as [Proloquo2Go](http://www.assistiveware.com/product/proloquo2go). Note some Hardware can run multiple Software's. (e.g. an iPad can have multiple apps.) Some hardware can only run one software (e.g. [Nova Chat](http://www.liberator.co.uk/nova-chat-8.html)). 
 
+See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyWmRvdzNxUDZYbjg/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+
 ###Must
 
 ###Should
@@ -111,6 +119,9 @@ This is software that runs on a Hardware - Advanced system. Examples include [To
 #1.1.5 Product type - Vocabulary
 
 This is how the words are laid out in the system (NB: Software, Hardware-Simple and Hardware-Low-tech can all have vocabulary. Its largely going to be Software however). For example we could lay the words out with 'core' words (e.g. Me, Go, Want) or lots of nouns in topic pages 'School', 'Food', 'Cinema'). We may use phrases  or we may use singular words. We also may use [symbols](http://www.widgit.com/symbols/index.htm) (its the same as an icon) to help support individuals with poor eyesight or literacy. Here is an [example of some types of Vocabulary that run in the Grid 2 software](http://www.smartboxat.com/software/grid-sets/). Some software has only one Vocabulary. Some (such as the Grid) have many. Some may have None ready made. 
+
+
+See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHeEFoYWk0TE0/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
 
 ###Must
 
@@ -134,7 +145,8 @@ This is how the words are laid out in the system (NB: Software, Hardware-Simple 
 
 #1.1.7 Product type - Accessory
 NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
-NB: Was called "AssociatedList" in original mockups
+
+See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyOTZfVUx3QWxZc1k/edit) for more information for the fields. NB: Was called "AssociatedList" in original mockups. 
 
 ###Must
 * Each "Accessory Page" has title, Long Text, Images (Multiple), and an associated List
