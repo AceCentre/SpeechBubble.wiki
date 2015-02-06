@@ -34,7 +34,7 @@
 
 ***
 
-#0. Creating
+#1. Creating
 
 NB: Some of the MSC elements specific to different areas are found in Moderation & Editing. 
 
@@ -145,7 +145,7 @@ NB: Was called "AssociatedList" in original mockups
 * Each entry is just presented to the end user as a table. Each item in the list does not have to have its own separate page. 
  
 
-#2. Flat pages
+#3. Flat pages
 ###Must
 * A number of static pages need to exist. These are at present 
 
@@ -170,7 +170,7 @@ NB: Was called "AssociatedList" in original mockups
 * Use [harp](https://www.npmjs.com/package/harp)? 
 * Could make use of [markdown extensions](https://en.wikipedia.org/wiki/Markdown#Extensions), notably [TOC (node-gfmtoc)](https://github.com/hail2u/node-gfmtoc) ([or marked-toc](https://www.npmjs.com/package/marked-toc), [or maybe node-discount which does this built-in](https://github.com/tj/node-discount)) for better styling - particularly for long pages. [This may help!](https://github.com/cko/markdown-node-guide)
 
-#3. Contact form
+#4. Contact form
 ##Must
 * have a contact page (see flat-pages)
 
@@ -178,7 +178,7 @@ NB: Was called "AssociatedList" in original mockups
 * Have a contact form page. Email sent to a predefined address in a config file. 
 * Email sent by Mandrill API
 
-#4. Moderation
+#5. Moderation
 
 NB: This is one area that Lyndon's dev branch has pretty much cracked. 
 
@@ -196,7 +196,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 * Version history could be by signed in members only. 
 
 
-#5. User settings view
+#6. User settings view
 ###Must
 * Each user can access their own profile page. 
 * Each user can change their firstname, lastname, role (professionnal,parent,aac user, other), region (UK, Europe, USA, Australia, Other) and whether to be on the mailing list
@@ -208,7 +208,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 * Each user could have displayed a list of their edited pages
 * Each user could have displayed a list of their favourited pages 
 
-#6. Admin-User settings
+#7. Admin-User settings
 ###Must
 * Admin should have access to a page to list current users and change their role from Standard,Moderator, Admin
 
@@ -218,7 +218,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 ###Could
 * be able to delete a user with warning
 
-#7. Display view
+#8. Display view
 ###Must
 * Display each product type individually. 
 * Display in a intuitive manner (see User Stories brief for more information and [issue #20](https://github.com/ACECentre/SpeechBubble/issues/20) for discussion re: icons)
@@ -242,7 +242,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 ###Could
 * Display associated supported products for each supplier 
 
-#8. Search (/Homepage)
+#9. Search (/Homepage)
  
 
 ###Must
@@ -259,7 +259,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 * Provide an interface to search all-text across site
 
 
-#9. Registration
+#10. Registration
 
 ###Must
 * Collect the following fields: firstname, lastname, role (professionnal,parent,aac user, other), region (UK, Europe, USA, Australia, Other) and whether to be on the mailing list (checkbox)
@@ -279,13 +279,13 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 * Use Mandrill-API for mailings 
 * Try and detect spam accounts
 
-#10. Emails-out
+#11. Emails-out
 
 ###Should
 * Be templatable
 * Make use of Mandrill-API for mailing out
 
-#11. Compare 
+#12. Compare 
 Please see 'User stories brief' for more information
 Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for more info
 
@@ -297,7 +297,7 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 * A method of removing items from the queue.
 * A display view of seeing items side by side.
 
-#12. Comments
+#13. Comments
 #Must
 * Comments on all types excluding accessory pages.  [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier). 
 * Have a method of reviewing comments. 
