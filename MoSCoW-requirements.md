@@ -138,11 +138,17 @@ NB: Was called "AssociatedList" in original mockups
 * Could make use of [markdown extensions](https://en.wikipedia.org/wiki/Markdown#Extensions), notably [TOC (node-gfmtoc)](https://github.com/hail2u/node-gfmtoc) ([or marked-toc](https://www.npmjs.com/package/marked-toc), [or maybe node-discount which does this built-in](https://github.com/tj/node-discount)) for better styling - particularly for long pages. [This may help!](https://github.com/cko/markdown-node-guide)
 
 #3. Contact form
-## COULD
+##Must
+* have a contact page (see flat-pages)
+
+##Could
 * Have a contact form page. Email sent to a predefined address in a config file. 
 * Email sent by Mandrill API
 
 #4. Moderation
+
+NB: This is one area that Lyndon's dev branch has pretty much cracked. 
+
 ###Must
 * Moderation only allowed to 'Moderators'
 * All edits & creates of 1.1.1 to 1.1.5 must be put in modeation queue unless by a moderator/admin. 
