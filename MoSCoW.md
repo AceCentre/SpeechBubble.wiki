@@ -1,11 +1,13 @@
 1. Editing
-    1.1.1. Product type - Hardware - Advanced
-    1.1.2. Product type - Hardware - Simple
-    1.1.3. Product type - Hardware - Low-tech
-    1.1.4. Product type - Software/App 
-    1.1.5. Product type - Vocabulary
-    1.1.6. Product type - Accessory
-    1.1.7. Supplier
+
+    1.1.1.   Product type - Hardware - Advanced
+    1.1.2.   Product type - Hardware - Simple
+    1.1.3.   Product type - Hardware - Low-tech
+    1.1.4.   Product type - Software/App 
+    1.1.5.   Product type - Vocabulary
+    1.1.6.   Product type - Accessory
+    1.1.7.   Supplier
+
 2. Flat pages
 3. Contact form
 5. Moderation
