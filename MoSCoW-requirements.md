@@ -249,6 +249,10 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 >     Ease of editing
 >     Reliability
 
+>     Suppliers
+>     Support
+
+
 * Any links to play.google.com or itunes needs to go via a LinkDoubler account to help pay for the ongoing development and upkeep of the site. 
 * Display suppliers
 
@@ -261,13 +265,14 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
  
 
 ###Must
-* Be able to search on a range of predefined aspects. 
-* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/14). Note that not all items are in Vocabularies. For example if you select "NO" to predefined vocabulary then the search will look through ALL items with or without associated vocabularies AND Devices AND Software which meet the other criteria (Access and dedicated features). 
-
-###Should
 * Provide an interface to specifically choose all types that run on a particular type of hardware or operating system
 * Provide an interface to also search for Devices, Vocabulary and Software. 
 * On clicking this it would provide a form of relevant items (similar to the edit form of each) to allow a user to search on features 
+
+
+###Should
+* Be able to search on a range of predefined aspects - which may map to multiple fields across multiple different product types. 
+* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/14). Note that not all items are in Vocabularies. For example if you select "NO" to predefined vocabulary then the search will look through ALL items with or without associated vocabularies AND Devices AND Software which meet the other criteria (Access and dedicated features). 
 
 ###Could
 * Provide an interface to list all suppliers, with a filter of region.
