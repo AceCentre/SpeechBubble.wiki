@@ -143,6 +143,9 @@ See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHe
 * Each supplier could have multiple regions. 
 
 #1.1.7 Product type - Accessory
+
+This is a standalone page with a table listing things. E.g. Cases for iPads or Speakers or Different specialist mice. Each entry does not have to have its own page. 
+
 NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
 
 See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyOTZfVUx3QWxZc1k/edit) for more information for the fields. NB: Was called "AssociatedList" in original mockups. 
