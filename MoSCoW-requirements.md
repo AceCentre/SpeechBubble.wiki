@@ -262,7 +262,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 ###Could
 * Display associated supported products for each supplier 
 * If a user is from the states the site could change the regional information shown to the user. e.g. default to $ for pricing and region: US making all other regions in search lower priority. 
-
+* The site will have a lot of terms that we need to standardise. We intend to do this in a flat page ("Glossary") however these terms could automagically  be styled across the site to indicate that there is a definition available. When clicked a short 'tooltip' could occur defining the word. 
 
 #9. Search (/Homepage)
  
@@ -280,7 +280,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 ###Could
 * Provide an interface to list all suppliers, with a filter of region.
 * Provide an interface to search all-text across site
-
+* Provide a way of getting a hard link to the search for future use. This has another benefit - we could create links to these searches e.g. "iPad Apps that are text based only", "Devices that support eyegaze" etc. 
 
 #10. Registration
 
