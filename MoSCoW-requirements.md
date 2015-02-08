@@ -119,24 +119,22 @@ See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyWmRvd
 ###Must
 
 * Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#604)
-* 
+* Support other aspects in the forms notably linking to associated Vocabulary and Hardware. An overview can be seen [here](https://docs.google.com/file/d/0B91pKdPTCdPyWmRvdzNxUDZYbjg/edit). 
+* Note if a user selects "Works on a dedicated device" then it will provide a select box with only devices marked 'Dedicated'.
 
 ###Should
 
-###Could
+* Note the intricacy of selecting vocabs. This is a Should
 
 #1.1.5 Product type - Vocabulary
 
-This is how the words are laid out in the system (NB: Software, Hardware-Simple and Hardware-Low-tech can all have vocabulary. Its largely going to be Software however). For example we could lay the words out with 'core' words (e.g. Me, Go, Want) or lots of nouns in topic pages 'School', 'Food', 'Cinema'). We may use phrases  or we may use singular words. We also may use [symbols](http://www.widgit.com/symbols/index.htm) (its the same as an icon) to help support individuals with poor eyesight or literacy. Here is an [example of some types of Vocabulary that run in the Grid 2 software](http://www.smartboxat.com/software/grid-sets/). Some software has only one Vocabulary. Some (such as the Grid) have many. Some may have None ready made. 
+This is how the words are laid out in the system (NB: Software, Hardware-Simple and Hardware-Low-tech can all have vocabulary). For example we could lay the words out with 'core' words (e.g. Me, Go, Want) or lots of nouns in topic pages 'School', 'Food', 'Cinema'). We may use phrases  or we may use singular words. We also may use [symbols](http://www.widgit.com/symbols/index.htm) (its the same as an icon) to help support individuals with poor eyesight or literacy. Here is an [example of some types of Vocabulary that run in the Grid 2 software](http://www.smartboxat.com/software/grid-sets/). Some software has only one Vocabulary (such as many iPad apps). Some (such as the Grid) have many. Some may have None but allow the language to be laid out in a certain way. 
 
-
-See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHeEFoYWk0TE0/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+Vocabularies take on some of their features from the parent Software. E.g. think of an app - it may have only Vocabulary installed therefore it has the same price, urls, etc, access method .. But a lot of these can be over-ridden at the vocabulary level. Take for example an  [Accent 1000](http://www.liberator.co.uk/accent-1000.html) which runs [NuVoice Software](http://www.prentrom.com/downloads/pass?id=205). This software is technically free (supplied only with a Accent device) supports all access methods. However the Vocabulary [CoreScanner](https://aaclanguagelab.com/blog/core-scanner-an-aac-language-program-designed-for-switch-scanning) is only designed for Switch Scanning. So at the software level everything would be ticked - but at the Vocabulary level CoreScanner would only have Switch access as the access method. 
 
 ###Must
+* Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#489) . (Note logic in [Edit view](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHeEFoYWk0TE0/edit) has been further tweaked and is correct in the forms.py currently.)
 
-###Should
-
-###Could
 
 #1.1.6 Supplier 
 ###Must
@@ -145,7 +143,7 @@ See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHe
 * If a supplier has multiple regions they should enter their details in multiple times
 
 ###Should
-* regions are listed in a region table in the database (i.e. editable). Just a string. 
+* regions are listed in a region table in the database or file (i.e. editable by a sysadmin). Just a string. 
 * regions should be at outset: UK, Europe, Australia, USA, Worldwide. 
 
 ###Could
