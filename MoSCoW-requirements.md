@@ -12,13 +12,13 @@
 
 1. [Creating](#1-creating)
 2. [Editing](#2-editing)
-    * [1.1.1. Product type - Hardware - Advanced](#111-product-type---hardware---advanced)
-    * [1.1.2. Product type - Hardware - Simple](#112-product-type---hardware---simple)
-    * [1.1.3. Product type - Hardware - Low-tech](#113-product-type---hardware---low-tech)
-    * [1.1.4. Product type - Software/App](#114-product-type---software-app) 
-    * [1.1.5. Product type - Vocabulary](#115-product-type---vocabulary)
-    * [1.1.6. Supplier](#116-product-type---supplier)
-    * [1.1.7. Product type - Accessory](#117-product-type---accessory)
+    * [2.1. Product type - Hardware - Advanced](#21-product-type---hardware---advanced)
+    * [2.2. Product type - Hardware - Simple](#22-product-type---hardware---simple)
+    * [2.3. Product type - Hardware - Low-tech](#23-product-type---hardware---low-tech)
+    * [2.4. Product type - Software/App](#24-product-type---software-app) 
+    * [2.5. Product type - Vocabulary](#25-product-type---vocabulary)
+    * [2.6. Supplier](#26-product-type---supplier)
+    * [2.7. Product type - Accessory](#27-product-type---accessory)
 3. [Flat pages](#3-flat-pages)
 4. [Contact form](#4-contact-form)
 5. [Moderation](#5-moderation)
@@ -35,36 +35,40 @@
 
 #1. Creating
 
-NB: Some of the MSC elements specific to different areas are found in Moderation & Editing. 
+NB: Some of the Must-Should-Could elements specific to different areas are found in Moderation & Editing. 
 
 ###Must
-* Provide a walk-through type interface to allow the user to have a easy to use interface through the creation process. (see current dev branch for the startings of this). There are many pages (? multi-page forms) and checkboxes and select boxes. ? [select2](https://select2.github.io/examples.html)).  
-* Allow a user to create entries for each of the Product types (See [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier)). For an overview of these [see also this image](https://drive.google.com/file/d/0B91pKdPTCdPybEcwMEFTdm83MTA/view?usp=sharing).
-* The logic and definition of each product type needs to be flexible. As new features get added or become redundant we need a way of maintaining the system. (This was one of the core decisions behind going to a bespoke system rather than developing django). It can be some kind of template, XML file or something else. i.e. it will not be regularly but in the first 6 months it is expected this logic may get altered quite (e.g. 40%) a bit 
+* Provide a easy to use interface to allow a regular logged in user to create the different Product types available (2.1-2.6) creation process. (see current dev branch for the startings of this). These can end up being very long with numerous checkboxes and select boxes.   
+* Allow a user to create entries for each of the Product types discussed below (See [2.1](#21-product-type---hardware---advanced)-[2.6](#26-product-type---supplier)) - excluding accessory pages. For an overview of these [see also this image](https://drive.google.com/file/d/0B91pKdPTCdPybEcwMEFTdm83MTA/view?usp=sharing).
+* The logic and definition of each product type needs to be flexible. As new features get added or become redundant we need a way of maintaining the system. (This was one of the core decisions behind going to a bespoke system rather than developing django). It can be some kind of template, XML file or something else. i.e. it will not be regular in the long term but in the first 6 months it is expected this logic may get altered quite a bit. 
+* On submitting new entries, some validation should occur of the form fields and the entry put into the moderation queue. See [Moderation](#5-moderation) for more information. 
 
 ###Should
 * Any logged in user can create. 
+
+#Could
+* [select2](https://select2.github.io/examples.html)) may be of use
+* To make options easier it has been suggested to display elements on a IF/ELSE style - so IF i selected 'Symbols' a whole range of options are then shown. If I don't then the supporting options are not shown. The entire process could be designed like this - or just the major steps.
 
 #1. Editing/Creating
 
 ###Must
 * Be allowed by registered users
-* Anybody can edit any item already created. All edits are moderated by one of the users in the Moderator group
-* Should be able to edit the five different aspects: Hardware, Suppliers, Software, Vocabulary,  
-* Edit - same as create screen but with a textfield 'summary of changes for moderator'. 
-* Deletes only possible by admin. Equipment can be marked as "Discontinued" which makes it unavailable to the search interface. 
-* Each item must have a unique url. URL's should be simple as possible. domain.com/_title_ of product for example. An editor can change the URL but this does not need to be shown explicitly (e.g. Under an "advanced" tab for example). If a route for _title_ already exists then urls should be _title_n where n is incremental. 
+* Anybody can edit any item already created. All edits are [moderation](#5-moderation) by one of the users in the Moderator group
+* Should be able to edit the five major product types: Hardware, Suppliers, Software, Vocabulary. 
+* Creation of an Accessory page not required - only by Admin or moderators. Edit however is allowed of the accessory page. 
+* Edit - same as create screen but with a textfield displayed neatly 'summary of changes for moderator'. Think of this as a line in a git commit. 
+* Deletes only possible by admin. Equipment can be marked as "Discontinued" which makes it unavailable to the simplified search interface. 
+* Each item must have a unique url. URL's should be simple as possible. domain.com/_title_ of product for example. A moderator (not editor) can change the URL but this does not need to be shown explicitly (e.g. Under an "advanced" tab for example). If a route for _title_ already exists then urls should be _title_n where n is incremental. 
  
 
 ###Should
 * Note that all pages should have a version history. Edits are made to the latest version.  
-* If a edit is in place - Lock the page for editing until moderated. (i.e. place in moderation queue)
-* All registered users should be able to edit Accessories. If not then this is only by admin. 
+* If a edit is in place - Lock the page for editing until moderated. (i.e. place in moderation queue). 
 
 ###Could
 * Auto Save
 * Editors get notified by email of any new edits and to check the moderation queue
-* Forms are long. How do we best display this? Multi-stage forms? (see issue [#7](https://github.com/ACECentre/SpeechBubble/issues/7) and latest dev build where Lyndon was converting to multi-stage forms)
 * For different versions of the entry its suggested that domain.com/1010151234/_title_ may be suitable where 101010141234 is DMYHM . Happy for a better suggestion. 
 
 #1.1.1 Product type - Hardware - Advanced
@@ -74,6 +78,11 @@ Think of this as a PC/iPad/Tablet. An example of this is a iPad or an [Accent 10
 See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
 
 ###Must
+
+* Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#L287)
+* Have additional fields such as Multiple images (maximum of 4) which are uploaded to the site 
+* Note if A associated Software is selected then user is directed to choose the Software.
+* If software does not exist to user then they a hint is provided that they must make this first. 
 
 ###Should
 
