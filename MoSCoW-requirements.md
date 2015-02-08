@@ -152,7 +152,7 @@ Vocabularies take on some of their features from the parent Software. E.g. think
 
 #1.1.7 Product type - Accessory
 
-This is a standalone page with a table listing things. E.g. Cases for iPads or Speakers or Different specialist mice. Each entry does not have to have its own page. 
+This is a standalone page with a table listing things. E.g. Cases for iPads or Speakers or Different specialist mice. Each entry does not have to have its own page. [This gives you an idea of the kind of thing I'm thinking](http://appsforaac.net/content/ipad-cases).  
 
 NB: This is not a MUST overall. It's a should. If we have flat pages then this may be possible with flat pages in the first instance.
 
