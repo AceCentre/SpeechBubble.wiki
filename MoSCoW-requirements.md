@@ -17,7 +17,7 @@
     * [2.3. Product type - Hardware - Low-tech](#23-product-type---hardware---low-tech)
     * [2.4. Product type - Software/App](#24-product-type---software-app) 
     * [2.5. Product type - Vocabulary](#25-product-type---vocabulary)
-    * [2.6. Supplier](#26-product-type---supplier)
+    * [2.6. Supplier](#26-supplier)
     * [2.7. Product type - Accessory](#27-product-type---accessory)
 3. [Flat pages](#3-flat-pages)
 4. [Contact form](#4-contact-form)
@@ -51,7 +51,7 @@ NB: Some of the Must-Should-Could elements specific to different areas are found
 * [select2](https://select2.github.io/examples.html) may be of use
 * To make options easier it has been suggested to display elements on a IF/ELSE style - so IF i selected 'Symbols' a whole range of options are then shown. If I don't then the supporting options are not shown. The entire process could be designed like this - or just the major steps.
 
-#1. Editing/Creating
+#2. Editing
 
 ###Must
 * Be allowed by registered users
