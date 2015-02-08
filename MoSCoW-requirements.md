@@ -47,7 +47,7 @@ NB: Some of the Must-Should-Could elements specific to different areas are found
 * Any logged in user can create. 
 
 #Could
-* [select2](https://select2.github.io/examples.html)) may be of use
+* [select2](https://select2.github.io/examples.html) may be of use
 * To make options easier it has been suggested to display elements on a IF/ELSE style - so IF i selected 'Symbols' a whole range of options are then shown. If I don't then the supporting options are not shown. The entire process could be designed like this - or just the major steps.
 
 #1. Editing/Creating
