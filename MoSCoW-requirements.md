@@ -273,7 +273,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 
 ###Should
 * Be able to search on a range of predefined aspects - which may map to multiple fields across multiple different product types. 
-* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/14). Note that not all items are in Vocabularies. For example if you select "NO" to predefined vocabulary then the search will look through ALL items with or without associated vocabularies AND Devices AND Software which meet the other criteria (Access and dedicated features). 
+* Allow to search across all product types (excluding Suppliers and Accessories) which meet the criteria. Note there will need to be a mapping between these front-end search terms and the relevant fields in the product types.  An example mock-up can be seen following the links here [(issue #17)](https://github.com/ACECentre/SpeechBubble/issues/17). Note that not all items are in Vocabularies. For example if you select "NO" to predefined vocabulary then the search will look through ALL items with or without associated vocabularies AND Devices AND Software which meet the other criteria (Access and dedicated features). 
 
 ###Could
 * Provide an interface to list all suppliers, with a filter of region.
