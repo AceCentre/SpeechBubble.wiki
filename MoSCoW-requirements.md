@@ -27,9 +27,10 @@
 8. [Display views](#8-display-view)
 9. [Search (/homepage)](#9-search-homepage)
 10. [Registration](#10-registration)
-11. [Emails-out](#11-emails-out)
+11. [Emails-out](#2-emails-out)
 12. [Compare](#12-compare)
 13. [Comments](#13-comments)
+14. [Ratings](#14-ratings)
 
 ***
 
@@ -71,7 +72,7 @@ NB: Some of the Must-Should-Could elements specific to different areas are found
 * Editors get notified by email of any new edits and to check the moderation queue
 * For different versions of the entry its suggested that domain.com/1010151234/_title_ may be suitable where 101010141234 is DMYHM . Happy for a better suggestion. 
 
-#1.1.1 Product type - Hardware - Advanced
+#2.1 Product type - Hardware - Advanced
 
 Think of this as a PC/iPad/Tablet. An example of this is a iPad, an [Accent 1000](http://www.liberator.co.uk/accent-1000.html) or [SB10](http://www.smartboxat.com/products/sb10/) (which by the way are both a Dell Latitude 10 tablets. We will be putting in a generic tablet from a PC supplier when its appropriate)
 
@@ -85,7 +86,7 @@ There is associated Software (and thus Vocabulary)  for these systems
 * If software does not exist to user then they a hint is provided that they must make this first. 
 
 
-#1.1.2 Product type - Hardware - Simple
+#2.2 Product type - Hardware - Simple
 
 Think of this as a talking button. i.e. it has a standard AA battery and a recordable chip in it that can record your voice then play it back when a button is hit. Devices can have one more or many buttons on them. An example of this is a [TechTalk](http://www.evas.com/Datasheets/AMDITECH.htm) or a [LittleStep](http://www.inclusive.co.uk/ablenet-littlemack-p2041)
 
@@ -96,7 +97,7 @@ Note there is no associated Software or Vocabulary for these systems.
 * Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#L92)
 * Have [additional fields](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) such as Multiple images (maximum of 4) which are uploaded to the site 
 
-#1.1.3 Product type - Hardware - Low-tech
+#2.3 Product type - Hardware - Low-tech
 
 Think of this as a paper based book - or resource you create to print in paper. An example of this is [PODD](http://www.novita.org.au/Content.aspx?p=683) or [Look2Talk](http://acecentre.org.uk/look2talk-complete2)
 
@@ -110,7 +111,7 @@ Note this type is a SHOULD overall.
 * Comments and ratings (This is explicit in [Comments](#13-comments) and [Ratings](#14-ratings) however the real strength of this area is in the ratings and comments)
 
 
-#1.1.4 Product type - Software/App
+#2.4 Product type - Software/App
 
 This is software that runs on a Hardware - Advanced system. Examples include [Tobii Communicator](http://www.tobii.com/en/assistive-technology/global/products/software/tobii-communicator/), [The Grid 2](http://sensorysoftware.com/grid-software-for-aac/grid2_aac_software/) or apps such as [Proloquo2Go](http://www.assistiveware.com/product/proloquo2go). Note some Hardware can run multiple Software's. (e.g. an iPad can have multiple apps.) Some hardware can only run one software (e.g. [Nova Chat](http://www.liberator.co.uk/nova-chat-8.html)). Some software can run on multiple systems (e.g. [Compass](http://www.tobiidynavox.com/compass-overview/) runs on iOS, Windows and Android)
 
@@ -126,7 +127,7 @@ See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyWmRvd
 
 * Note the intricacy of selecting vocabs. This is a Should
 
-#1.1.5 Product type - Vocabulary
+#2.5 Product type - Vocabulary
 
 This is how the words are laid out in the system (NB: Software, Hardware-Simple and Hardware-Low-tech can all have vocabulary). For example we could lay the words out with 'core' words (e.g. Me, Go, Want) or lots of nouns in topic pages 'School', 'Food', 'Cinema'). We may use phrases  or we may use singular words. We also may use [symbols](http://www.widgit.com/symbols/index.htm) (its the same as an icon) to help support individuals with poor eyesight or literacy. Here is an [example of some types of Vocabulary that run in the Grid 2 software](http://www.smartboxat.com/software/grid-sets/). Some software has only one Vocabulary (such as many iPad apps). Some (such as the Grid) have many. Some may have None but allow the language to be laid out in a certain way. 
 
@@ -136,7 +137,7 @@ Vocabularies take on some of their features from the parent Software. E.g. think
 * Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#489) . (Note logic in [Edit view](https://docs.google.com/file/d/0B91pKdPTCdPyVWdHeEFoYWk0TE0/edit) has been further tweaked and is correct in the forms.py currently.)
 
 
-#1.1.6 Supplier 
+#2.6 Supplier 
 ###Must
 * Each supplier has a name, URL, support details (text field), region
 * One region for each Supplier
@@ -150,7 +151,7 @@ Vocabularies take on some of their features from the parent Software. E.g. think
 * regions could have an admin view
 * Each supplier could have multiple regions. 
 
-#1.1.7 Product type - Accessory
+#2.7 Product type - Accessory
 
 This is a standalone page with a table listing things. E.g. Cases for iPads or Speakers or Different specialist mice. Each entry does not have to have its own page. [This gives you an idea of the kind of thing I'm thinking](http://appsforaac.net/content/ipad-cases).  
 
@@ -184,13 +185,17 @@ See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyOTZfV
 * These pages need to be editable
 
 ###Should
-* Should be a standard design that follows the design pattern of the site
+* Should be a standard design that follows the design pattern of the site i.e. a template with a drop-in area
 * Most of these pages are styled text with some images/links. Hence it makes sense putting them on the server as markdown if possible. 
 
 ###Could
-* Allow for a dynamic route e.g. /path - if path not defined then try and file the static file in /filesys/pages/path - and if not found then provide 404. 
-* Use [harp](https://www.npmjs.com/package/harp)? 
-* Could make use of [markdown extensions](https://en.wikipedia.org/wiki/Markdown#Extensions), notably [TOC (node-gfmtoc)](https://github.com/hail2u/node-gfmtoc) ([or marked-toc](https://www.npmjs.com/package/marked-toc), [or maybe node-discount which does this built-in](https://github.com/tj/node-discount)) for better styling - particularly for long pages. [This may help!](https://github.com/cko/markdown-node-guide)
+* Allow for a dynamic route e.g. /path - if path not defined then try and file the static file in /filesys/pages/path - and if not found then provide 404.
+* Could be a jade file.  
+* Could be simply a template 'flat-pages.html' with the main body variable calling in a jade template lookup from the path. 
+* Jade is nice but would like to make use of the markdown particularly for the non-savvy users in the office. Think this is just a filter in Jade. 
+
+
+(For the record I'm leaving this here.. make use of [markdown extensions](https://en.wikipedia.org/wiki/Markdown#Extensions), notably [TOC (node-gfmtoc)](https://github.com/hail2u/node-gfmtoc) ([or marked-toc](https://www.npmjs.com/package/marked-toc), [or maybe node-discount which does this built-in](https://github.com/tj/node-discount)) for better styling - particularly for long pages. [This may help!](https://github.com/cko/markdown-node-guide))
 
 #4. Contact form
 ##Must
@@ -206,7 +211,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 
 ###Must
 * Moderation only allowed to 'Moderators'
-* All edits & creates of 1.1.1 to 1.1.5 must be put in modeation queue unless by a moderator/admin. 
+* All edits & creates of 2.1 to 2.5 must be put in modeation queue unless by a moderator/admin. 
 * Queue displays a list of items to be moderated, who last edited, when and any notes followed by the action: Modearate, Publish, Decline edit
 * On clicking 'moderate' it provides access to the edit screen. If accepted then moderator can press "Publish". 
 * On clicking 'Decline' moderator is asked for a comment. Email sent to editor. Product is 'unlocked' and editor is asked to make any further changes again. The editied version is kept in the version history but not made live. i.e. the discussion and declined version can be seen if client clicks on the version history 
@@ -247,23 +252,8 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 
 ###Should
 * Show relationships between product types. E.g. If hit a Software - show related vocabularies and related hardware. 
-* Provide a comments system. Disqus is fine. Ideally should link with the login/auth system of site. 
-* Provide a rating system for hardware and software (see issue [#21](https://github.com/ACECentre/SpeechBubble/issues/21))  
-
->     Hardware
->     Reliability
->     Appearance
->     Ease of use
-
->     Software
->     Ease of use
->     Ease of editing
->     Reliability
-
->     Suppliers
->     Support
-
-
+* Provide a [comments system](#13-comments). 
+* Provide a [ratings system](#14-ratings).
 * Any links to play.google.com or itunes needs to go via a LinkDoubler account to help pay for the ongoing development and upkeep of the site. 
 * Display suppliers
 
@@ -310,7 +300,7 @@ NB: This is one area that Lyndon's dev branch has pretty much cracked.
 * Use Mandrill-API for mailings 
 * Try and detect spam accounts
 
-#11. Emails-out
+#2. Emails-out
 
 ###Should
 * Be templatable
@@ -330,7 +320,7 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 
 #13. Comments
 ###Must
-* Comments on all types excluding accessory pages.  [1.1.1](#111-product-type---hardware---advanced)-[1.1.6](#116-product-type---supplier). 
+* Comments on all types excluding accessory pages.  [2.1](#21-product-type---hardware---advanced)-[2.6](#26-product-type---supplier). 
 * Have a method of reviewing comments. 
 
 ###Should
@@ -340,3 +330,22 @@ Also see [issue #16](https://github.com/ACECentre/SpeechBubble/issues/16) for mo
 
 ###Could
 * Moderation be done via a admin screen available to moderators. 
+
+#14. Ratings
+###Must
+* Provide a rating system for hardware, software and suppliers (see issue [#21](https://github.com/ACECentre/SpeechBubble/issues/21))  
+
+>     Hardware
+    >>     Reliability
+    >>     Appearance
+    >>     Ease of use
+
+>     Software
+    >>     Ease of use
+    >>     Ease of editing
+    >>     Reliability
+
+>     Suppliers
+    >>     Support
+
+
