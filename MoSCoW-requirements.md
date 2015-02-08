@@ -73,52 +73,53 @@ NB: Some of the Must-Should-Could elements specific to different areas are found
 
 #1.1.1 Product type - Hardware - Advanced
 
-Think of this as a PC/iPad/Tablet. An example of this is a iPad or an [Accent 1000](http://www.liberator.co.uk/accent-1000.html). 
+Think of this as a PC/iPad/Tablet. An example of this is a iPad, an [Accent 1000](http://www.liberator.co.uk/accent-1000.html) or [SB10](http://www.smartboxat.com/products/sb10/) (which by the way are both a Dell Latitude 10 tablets. We will be putting in a generic tablet from a PC supplier when its appropriate)
 
-See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
-
+There is associated Software (and thus Vocabulary)  for these systems
+ 
 ###Must
 
 * Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#L287)
-* Have additional fields such as Multiple images (maximum of 4) which are uploaded to the site 
-* Note if A associated Software is selected then user is directed to choose the Software.
+* Have [additional fields](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) such as Multiple images (maximum of 4) which are uploaded to the site 
+* Note if a associated Software is selected then user is directed to choose the Software.
 * If software does not exist to user then they a hint is provided that they must make this first. 
 
-###Should
-
-###Could
 
 #1.1.2 Product type - Hardware - Simple
 
-Think of this as a talking button. i.e. it has a standard AA battery and a recordable chip in it that can record your voice then play it back when a button is hit. Devices can have one more or many buttons on them. An example of this is a [TechTalk](http://www.evas.com/Datasheets/AMDITECH.htm)
+Think of this as a talking button. i.e. it has a standard AA battery and a recordable chip in it that can record your voice then play it back when a button is hit. Devices can have one more or many buttons on them. An example of this is a [TechTalk](http://www.evas.com/Datasheets/AMDITECH.htm) or a [LittleStep](http://www.inclusive.co.uk/ablenet-littlemack-p2041)
 
-See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+Note there is no associated Software or Vocabulary for these systems. 
 
 ###Must
 
-###Should
-
-###Could
+* Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#L92)
+* Have [additional fields](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) such as Multiple images (maximum of 4) which are uploaded to the site 
 
 #1.1.3 Product type - Hardware - Low-tech
 
-Think of this as a paper based book - or resource you create to print in paper. An example of this is [PODD](http://www.novita.org.au/Content.aspx?p=683). 
+Think of this as a paper based book - or resource you create to print in paper. An example of this is [PODD](http://www.novita.org.au/Content.aspx?p=683) or [Look2Talk](http://acecentre.org.uk/look2talk-complete2)
 
-See [Edit detail for Device](https://docs.google.com/file/d/0B91pKdPTCdPydzlLajRMUEZPcWM/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
+Note there is no associated Software or Vocabulary for these systems. 
+Note this type is a SHOULD overall.
 
 ###Must
+* Low-tech has the following fields: Title, Description (Long Text), Associated Links (3 max urls), Support Link (1 url), Images (4 max), Cost (£,$,Aud), Requirements (Text), Manufacturer/Author. 
 
 ###Should
+* Comments and ratings (This is explicit in [Comments](#13-comments) and [Ratings](#14-ratings) however the real strength of this area is in the ratings and comments)
 
-###Could
 
 #1.1.4 Product type - Software/App
 
-This is software that runs on a Hardware - Advanced system. Examples include [Tobii Communicator](http://www.tobii.com/en/assistive-technology/global/products/software/tobii-communicator/), [The Grid 2](http://sensorysoftware.com/grid-software-for-aac/grid2_aac_software/) or apps such as [Proloquo2Go](http://www.assistiveware.com/product/proloquo2go). Note some Hardware can run multiple Software's. (e.g. an iPad can have multiple apps.) Some hardware can only run one software (e.g. [Nova Chat](http://www.liberator.co.uk/nova-chat-8.html)). 
+This is software that runs on a Hardware - Advanced system. Examples include [Tobii Communicator](http://www.tobii.com/en/assistive-technology/global/products/software/tobii-communicator/), [The Grid 2](http://sensorysoftware.com/grid-software-for-aac/grid2_aac_software/) or apps such as [Proloquo2Go](http://www.assistiveware.com/product/proloquo2go). Note some Hardware can run multiple Software's. (e.g. an iPad can have multiple apps.) Some hardware can only run one software (e.g. [Nova Chat](http://www.liberator.co.uk/nova-chat-8.html)). Some software can run on multiple systems (e.g. [Compass](http://www.tobiidynavox.com/compass-overview/) runs on iOS, Windows and Android)
 
 See [Edit detail for Software](https://docs.google.com/file/d/0B91pKdPTCdPyWmRvdzNxUDZYbjg/edit) for more information for the fields. Note that these are most up-to-date in the current dev branch. 
 
 ###Must
+
+* Have the range of fields available to edit/create as seen in [forms.py](https://github.com/ACECentre/SpeechBubble/blob/dev/speechbubble/forms.py#604)
+* 
 
 ###Should
 
