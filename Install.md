@@ -11,13 +11,14 @@ Install Git
 
 
 ## Install the specifics
-> npm install -g forever
-> npm install -g grunt-cli
-> npm install -g bower
 
-> gem update --system
-> gem install compass
-> gem install sass
+    npm install -g forever
+    npm install -g grunt-cli
+    npm install -g bower
+
+    gem update --system
+    gem install compass
+    gem install sass
 
 clone the repo
 
