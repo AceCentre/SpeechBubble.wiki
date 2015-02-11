@@ -7,7 +7,7 @@
 
 Install Git
 
-> apt-get install git git-core
+    apt-get install git git-core
 
 
 ## Install the specifics
@@ -27,9 +27,9 @@ switch to the develop branch
 
 then from within the project root:
 
-> npm install
-> bower install
-> grunt build
+    npm install
+    bower install
+    grunt build
 
 
 forever start /path_to_dist_directory/server/app.js
