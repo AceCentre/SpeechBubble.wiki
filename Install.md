@@ -1,7 +1,8 @@
 #Install and Running
 
+## Locally
 
-##Install: 
+###Install: 
 * ruby
 * node 0.12 min
 
@@ -10,7 +11,7 @@ Install Git
     apt-get install git git-core
 
 
-## Install the specifics
+### Install the specifics
 
     npm install -g forever
     npm install -g grunt-cli
@@ -18,9 +19,9 @@ Install Git
 
     gem update --system
     gem install compass
-    gem install sass
 
-clone the repo
+
+### Clone the repo
 
     git clone https://github.com/ACECentre/SpeechBubble.git
 
@@ -45,3 +46,44 @@ To run temporarily:
 To run 'forever':
 
     forever start /path_to_dist_directory/server/app.js
+
+
+#For Heroku
+
+### Install the specifics
+
+###Install the specifics
+    npm install -g forever
+    npm install -g grunt-cli
+    npm install -g bower
+
+    gem update --system
+    gem install compass
+
+###Clone the repo
+
+    git clone https://github.com/ACECentre/SpeechBubble.git
+
+    cd SpeechBubble
+
+    npm install -g yo
+    npm install -g generator-angular-fullstack
+
+### Build
+
+     yo angular-fullstack:heroku
+
+### Release 
+     grunt buildcontrol:heroku
+
+
+#For Dokku
+
+Install the VM (if digital ocean - select application and dokku)
+
+>> git clone https://github.com/ACECentre/SpeechBubble.git
+>> git remote add dokku dokku@_ip_address_here:_appname_
+>> git push dokku master
+
+Now something about yo and gruntbuildcontrol - just not sure how it gets to the server.. 
+
