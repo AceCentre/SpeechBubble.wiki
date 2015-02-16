@@ -1,6 +1,11 @@
 #Install and Running
 
-## Locally
+* [Locally](#-locally)
+* [Heroku](#-heroku)
+* [Dokku (with Digital Ocean)](#-dokku)
+
+
+##Locally
 
 ###Install: 
 * ruby
@@ -48,9 +53,8 @@ To run 'forever':
     forever start /path_to_dist_directory/server/app.js
 
 
-#For Heroku
+##Heroku
 
-### Install the specifics
 
 ###Install the specifics
     npm install -g forever
@@ -77,7 +81,7 @@ To run 'forever':
      grunt buildcontrol:heroku
 
 
-#For Dokku
+##Dokku
 
 Install the VM (if digital ocean - select application and dokku)
 
@@ -85,5 +89,5 @@ Install the VM (if digital ocean - select application and dokku)
 >> git remote add dokku dokku@_ip_address_here:_appname_
 >> git push dokku master
 
-Now something about yo and gruntbuildcontrol - just not sure how it gets to the server.. 
+Now something about yo and gruntbuildcontrol (maybe using [this](https://github.com/DaftMonk/generator-angular-fullstack)) - just not sure how it gets to the server.. 
 
