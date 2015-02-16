@@ -1,9 +1,9 @@
-#Install and Running
 
 * [Locally](#-locally)
 * [Heroku](#-heroku)
 * [Dokku (with Digital Ocean)](#-dokku)
 
+*-*
 
 ##Locally
 
