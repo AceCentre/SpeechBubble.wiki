@@ -85,9 +85,9 @@ To run 'forever':
 
 Install the VM (if digital ocean - select application and dokku)
 
->> git clone https://github.com/ACECentre/SpeechBubble.git
->> git remote add dokku dokku@_ip_address_here:_appname_
->> git push dokku master
+     git clone https://github.com/ACECentre/SpeechBubble.git
+     git remote add dokku dokku@_ip_address_here:_appname_
+     git push dokku master
 
 Now something about yo and gruntbuildcontrol (maybe using [this](https://github.com/DaftMonk/generator-angular-fullstack)) - just not sure how it gets to the server.. 
 
