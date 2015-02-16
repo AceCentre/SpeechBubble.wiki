@@ -1,9 +1,9 @@
 
-* [Locally](#-locally)
-* [Heroku](#-heroku)
-* [Dokku (with Digital Ocean)](#-dokku)
+* [Locally](#locally)
+* [Heroku](#heroku)
+* [Dokku (with Digital Ocean)](#dokku)
 
-*-*
+- - -
 
 ##Locally
 
