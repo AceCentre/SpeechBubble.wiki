@@ -1,5 +1,6 @@
 
 * [Locally](#locally)
+* [AWS](#aws)
 * [Heroku](#heroku)
 * [Dokku (with Digital Ocean)](#dokku)
 
@@ -51,6 +52,10 @@ To run temporarily:
 To run 'forever':
 
     forever start /path_to_dist_directory/server/app.js
+
+##AWS
+
+The site is already configured for AWS - the .ebextensions directory contains the relevant code to host with an elastic beanstalk app. Its designed to act as a Auto-scaling app with NGINX. There are some configuration variables you will need to add. You can see a list of these at SpeechBubble/server/config/local.env.sample.js
 
 
 ##Heroku
